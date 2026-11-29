@@ -1,0 +1,30 @@
+{
+  "name": "petomet-backend",
+  "version": "1.0.0",
+  "description": "Backend API for Solyug Energy Admin Dashboard",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "bcrypt": "^5.1.1",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "csv-parser": "^3.2.1",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "express-rate-limit": "^7.1.5",
+    "express-validator": "^7.3.2",
+    "google-auth-library": "^10.9.0",
+    "jimp": "^1.6.1",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^8.2.1",
+    "multer": "^2.2.0",
+    "nodemailer": "^6.9.11"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}
